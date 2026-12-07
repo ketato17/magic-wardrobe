@@ -1,0 +1,14 @@
+{
+  "name": "star-wardrobe",
+  "version": "1.0.0",
+  "description": "Cute outfit matching site where people can upload clothes, match outfits by occasion, and browse shop links.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "express-session": "^1.18.0"
+  }
+}
+
